@@ -37,6 +37,6 @@
 
 ## GitHub 活动
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=HMawa&theme=github-compact&hide_border=true" alt="HMawa's contribution graph" width="100%" />
+<img src="https://ghchart.rshah.org/2c4f7c/HMawa" alt="HMawa's GitHub contribution chart" width="100%" />
 
 <div align="center"><sub>Nyx Browser · displaywatch · privacy-screen · DevHound</sub></div>
