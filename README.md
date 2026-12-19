@@ -35,6 +35,20 @@
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows11&logoColor=white)
 
+## 闲处
+
+> 人皆知有用之用，而莫知无用之用也。 —— 《南华经·人间世》
+
+写代码之外，我也爱看别人做的好玩东西。下面几件不一定有用，胜在手艺清楚。
+
+- **[Skylight](https://github.com/cpaczek/skylight)** — 一只 RTL-SDR 收下头顶的 ADS-B 信号，把飞过的飞机按真实位置投到天花板上。像给屋顶做了一次 X 光；抬头就能看见天。
+- **[smallrx](https://github.com/ha7ilm/smallrx)** — 一百行以内的业余无线电接收机：一只 RTL-SDR，能解 AM / NFM / SSB。少不是寒酸，是把每一行都用在要紧处。
+- **[ESP-SDR](https://github.com/ESPARGOS/esp-sdr)** — 让 ESP32 的 Wi-Fi 射频改行做一台只收不发的 SDR。不添新硬件，靠的是一条没写进手册的调试通路。
+- **[DWMfix](https://github.com/Arccalc/Dwmfix)** — 副屏偶尔发卡，未必是显卡的事，可能只是 Windows 11 省电省过了头。让桌面合成器一直醒着，画面就顺了。
+- **[OpenLogi](https://github.com/AprilNEA/OpenLogi)** — 罗技鼠标的原生替代驱动：Rust、HID++、本地直连，不要账号，也不带遥测。还在活跃开发中。
+
+这些东西多半没有用处。可人除了赶路，也得抬头看看天。看过了，再回到自己的桌前，手会稳一点。
+
 ## GitHub 活动
 
 <img src="https://ghchart.rshah.org/2c4f7c/HMawa" alt="HMawa's GitHub contribution chart" width="100%" />
