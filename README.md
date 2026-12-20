@@ -26,6 +26,8 @@
 | [**privacy-screen**](https://github.com/HMawa/privacy-screen) | 截图豁免的全屏隐私遮罩；静默密码解锁、鼠标/触控板屏蔽、防烧屏 | PowerShell |
 | [**DevHound**](https://github.com/HMawa/DevHound) | 不在 PATH 也能找到的 Windows 开发环境扫描器（fork，含中文构建） | C++17 |
 
+**最新发布：** [nyx-browser v1.22.1](https://github.com/HMawa/nyx-browser/releases/tag/v1.22.1) · [privacy-screen v1.0.0](https://github.com/HMawa/privacy-screen/releases/tag/v1.0.0) · [displaywatch v1.0.0](https://github.com/HMawa/displaywatch/releases/tag/v1.0.0) · DevHound 从源码构建
+
 ## 技术栈
 
 ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
